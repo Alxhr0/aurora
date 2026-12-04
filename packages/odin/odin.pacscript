@@ -1,12 +1,12 @@
 pkgname="odin"
 arch=("amd64")
-pkgver="2026-11a"
+pkgver="2026-12"
 source=("https://github.com/${pkgname}-lang/Odin/archive/refs/tags/dev-${pkgver}.tar.gz")
 depends=("clang")
 makedepends=("make" "clang")
 maintainer=("Alxhr0 <alxhr0@proton.me>")
 pkgdesc="Odin Programming Language"
-sha256sums=("f8ab36b8d6045d7ae953b60e30edea80d2e616da44b0712d73dd0688d684f278")
+sha256sums=("7e696509647cba80d67648ed65ae2302c490d50c6132314ba69fdacec38f5c1c")
 license="Zlib"
 
 build() {
