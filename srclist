@@ -54,6 +54,18 @@ pkgbase = hourglass
 
 pkgname = hourglass
 ---
+pkgbase = hyfetch
+	pkgver = 2.1.1
+	pkgdesc = 🏳️‍🌈 🏳️‍⚧️ Neofetch with LGBTQ+ pride flags!
+	arch = amd64
+	makedepends = cargo | rustup
+	license = MIT
+	maintainer = Alxhr0 <alxhr0@proton.me>
+	source = https://github.com/hykilpikonna/hyfetch/archive/refs/tags/2.1.1.tar.gz
+	sha256sums = 
+
+pkgname = hyfetch
+---
 pkgbase = ignis-git
 	pkgver = 0.1.0
 	pkgdesc = Widget framework for building desktop shells, written and configurable in Python
